@@ -85,7 +85,7 @@ export function activateHotspot(state, id) {
           say(state, 'Rook', 'Kraa! Kancing berkilau! Baiklah: kulihat bayangan kecil berjejak lengket ke arah sumur. Ini pita sobek yang jatuh darinya.');
           return 'solved';
         }
-        say(state, 'Rook', 'Kraa! Tanpa kilau, tanpa cerita.');
+        say(state, 'Rook', 'Kraa! Tanpa kilau, tanpa cerita. Bawa benda berkilau, baru paruhku mau terbuka.');
         return 'info';
       }
       say(state, 'Rook', 'Sudah kubilang: bayangan kecil, jejak lengket, ke arah sumur. Kraa!');
